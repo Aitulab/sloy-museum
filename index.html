@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Цифровой музей вымышленных артефактов 2190 года. Коллекция, хроника и интерактивная экскурсия.">
+  <meta name="theme-color" content="#14111f">
+  <title>СЛОЙ — Музей будущего</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Меню <span aria-hidden="true">≡</span></button>
+      <nav id="main-nav" aria-label="Основная навигация"><a href="index.html" aria-current="page">Главная</a><a href="collection.html">Коллекция</a><a href="archive.html">Хроника</a><a href="tour.html">Экскурсия</a><a href="contact.html">Контакты</a></nav>
+      <a class="header-ticket" href="tour.html">Начать экскурсию</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-image"><img class="" src="assets/hero.webp" srcset="assets/hero-small.webp 600w, assets/hero.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Большое кольцо из голубого стекла в тёмном выставочном зале" fetchpriority=high decoding="async"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-tag"><span></span> ЦИФРОВОЙ МУЗЕЙ / 2190</p>
+          <h1 id="home-title">Музей<br><em>будущего</em></h1>
+          <p class="hero-description">Три предмета из мира, которого ещё нет. В них сохранились звуки исчезнувшего квартала, живая оранжерея и ветер над городом.</p>
+          <div class="actions"><a class="button primary" href="tour.html">Начать экскурсию</a><a class="button secondary" href="collection.html">Смотреть коллекцию</a></div>
+        </div>
+        <div class="hero-label"><span class="orbit" aria-hidden="true"></span><span>Кольцо эха<br><strong>Экспонат из зала памяти</strong></span></div>
+      </div>
+    </section>
+    <div class="museum-strip"><div class="wrap"><span>СЛОЙ / ПОСТОЯННАЯ ЭКСПОЗИЦИЯ</span><span>Память · Природа · Город</span></div></div>
+    <section class="wrap section">
+      <div class="section-heading reveal"><div><p class="eyebrow">Из коллекции</p><h2>Что осталось<br>от будущего</h2></div><p>У каждого предмета есть своя роль в жизни вымышленного города. Изучите экспонаты и узнайте, зачем они были нужны.</p></div>
+      <div class="card-grid reveal">
+      <article class="card" data-category="echo" id="echo">
+        <div class="card-image"><img class="" src="assets/echo.webp" srcset="assets/echo-small.webp 600w, assets/echo.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Прозрачное ребристое голубое кольцо над тёмным постаментом" loading=lazy decoding="async"></div>
+        <div class="card-body">
+          <p class="card-meta"><span>Память</span><time>2174</time></p>
+          <h3>Кольцо эха</h3>
+          <p>Кольцо хранит последние звуки затопленного квартала. Чтобы услышать нужную улицу, посетитель поворачивает его на свет.</p>
+          <a class="button text-button" href="collection.html#echo">Об экспонате</a>
+        </div>
+      </article>
+      <article class="card" data-category="seed" id="seed">
+        <div class="card-image"><img class="" src="assets/seed.webp" srcset="assets/seed-small.webp 600w, assets/seed.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Светящийся зелёный куб с молодыми побегами папоротника" loading=lazy decoding="async"></div>
+        <div class="card-body">
+          <p class="card-meta"><span>Природа</span><time>2162</time></p>
+          <h3>Семя 09</h3>
+          <p>В капсуле выжил папоротник из старой оранжереи. Его потомки озеленили кварталы, где годами ничего не росло.</p>
+          <a class="button text-button" href="collection.html#seed">Об экспонате</a>
+        </div>
+      </article>
+      <article class="card" data-category="fabric" id="fabric">
+        <div class="card-image"><img class="" src="assets/fabric.webp" srcset="assets/fabric-small.webp 600w, assets/fabric.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Бордовая ребристая ткань, изогнутая волной на постаменте" loading=lazy decoding="async"></div>
+        <div class="card-body">
+          <p class="card-meta"><span>Город</span><time>2181</time></p>
+          <h3>Ткань ветра</h3>
+          <p>Гибкие панели на крышах меняли форму под напором воздуха и снимали нагрузку со старых зданий.</p>
+          <a class="button text-button" href="collection.html#fabric">Об экспонате</a>
+        </div>
+      </article></div>
+    </section>
+    <section class="wrap section tour-callout reveal">
+      <div class="tour-callout-inner">
+        <img class="" src="assets/archive.webp" srcset="assets/archive-small.webp 600w, assets/archive.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Портал и светящийся проход в пустом выставочном зале" loading=lazy decoding="async">
+        <div><p class="eyebrow">Виртуальная экскурсия</p><h2>Соберите свой слой</h2><p>Пройдите через три зала, примите три решения и соберите персональную запись о будущем.</p><a class="button primary" href="tour.html">Войти в первый зал</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <p>Вымышленный цифровой музей будущего</p></div>
+      <nav aria-label="Навигация в подвале"><a href="collection.html">Коллекция</a><a href="tour.html">Экскурсия</a><a href="contact.html">Обратная связь</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

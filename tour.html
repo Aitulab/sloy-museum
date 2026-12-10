@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивная экскурсия по трём залам музея СЛОЙ с персональной записью по итогам.">
+  <meta name="theme-color" content="#14111f">
+  <title>Экскурсия · СЛОЙ</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Меню <span aria-hidden="true">≡</span></button>
+      <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="collection.html">Коллекция</a><a href="archive.html">Хроника</a><a href="tour.html" aria-current="page">Экскурсия</a><a href="contact.html">Контакты</a></nav>
+      <a class="header-ticket" href="tour.html">Начать экскурсию</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap intro">
+      <p class="eyebrow">Маршрут по трём залам</p>
+      <h1>Экскурсия</h1>
+      <p>В каждом зале решите, что музей должен сохранить. В конце получите свою музейную запись с тремя выбранными фрагментами.</p>
+    </section>
+    <section class="wrap section content-start" aria-label="Интерактивный маршрут">
+      <div class="tour-status">
+        <ol class="tour-steps" aria-label="Залы экскурсии">
+          <li data-step="0" aria-current="step">01 Память</li>
+          <li data-step="1">02 Природа</li>
+          <li data-step="2">03 Город</li>
+        </ol>
+        <label class="progress-label">Пройдено залов <span data-progress-label>0 / 3</span><progress max="3" value="0"></progress></label>
+      </div>
+      <div id="tour-stage" aria-live="polite"></div>
+      <noscript><p class="message">Для прохождения экскурсии включите JavaScript. Пока можно <a href="collection.html">открыть коллекцию</a>.</p></noscript>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <p>Вымышленный цифровой музей будущего</p></div>
+      <nav aria-label="Навигация в подвале"><a href="collection.html">Коллекция</a><a href="tour.html">Экскурсия</a><a href="contact.html">Обратная связь</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

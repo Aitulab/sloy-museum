@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Хроника вымышленного города, из которого происходят экспонаты цифрового музея.">
+  <meta name="theme-color" content="#14111f">
+  <title>Хроника · СЛОЙ</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Меню <span aria-hidden="true">≡</span></button>
+      <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="collection.html">Коллекция</a><a href="archive.html" aria-current="page">Хроника</a><a href="tour.html">Экскурсия</a><a href="contact.html">Контакты</a></nav>
+      <a class="header-ticket" href="tour.html">Начать экскурсию</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap intro">
+      <p class="eyebrow">История вымышленного города</p>
+      <h1>Хроника</h1>
+      <p>Оранжереи, забытые улицы и необычные крыши появились в коллекции в разное время. Выберите год, чтобы узнать, как менялся город.</p>
+    </section>
+    <section class="wrap section content-start" aria-label="Линия времени">
+      <div class="year-nav" role="tablist" aria-label="Годы хроники">
+        <button type="button" role="tab" id="year-2162" aria-controls="event-2162" aria-selected="true">2162 <span>Оранжерея</span></button>
+        <button type="button" role="tab" id="year-2174" aria-controls="event-2174" aria-selected="false" tabindex="-1">2174 <span>Квартал</span></button>
+        <button type="button" role="tab" id="year-2181" aria-controls="event-2181" aria-selected="false" tabindex="-1">2181 <span>Крыши</span></button>
+      </div>
+      <article class="timeline-panel" id="event-2162" role="tabpanel" aria-labelledby="year-2162" tabindex="0">
+        <img class="" src="assets/seed.webp" srcset="assets/seed-small.webp 600w, assets/seed.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Светящийся зелёный куб с молодыми побегами папоротника" loading=lazy decoding="async"><div><p class="eyebrow">Весна / 2162</p><h2>Последняя оранжерея</h2><p>Когда почва в южной части города стала непригодна для посадок, биологи перенесли растения в капсулы. Девятая капсула пережила зиму без питания. Именно её папоротники первыми высадили во дворах.</p><a class="button secondary" href="collection.html#seed">Посмотреть «Семя 09»</a></div>
+      </article>
+      <article class="timeline-panel" id="event-2174" role="tabpanel" aria-labelledby="year-2174" tabindex="0" hidden>
+        <img class="" src="assets/echo.webp" srcset="assets/echo-small.webp 600w, assets/echo.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Прозрачное ребристое голубое кольцо над тёмным постаментом" loading=lazy decoding="async"><div><p class="eyebrow">Осень / 2174</p><h2>Голоса под водой</h2><p>Перед эвакуацией из старого квартала жители оставили у окон звукозаписывающие устройства. Так сохранились голоса, шум трамвая и даже звон вывески возле мастерской.</p><a class="button secondary" href="collection.html#echo">Посмотреть «Кольцо эха»</a></div>
+      </article>
+      <article class="timeline-panel" id="event-2181" role="tabpanel" aria-labelledby="year-2181" tabindex="0" hidden>
+        <img class="" src="assets/fabric.webp" srcset="assets/fabric-small.webp 600w, assets/fabric.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Бордовая ребристая ткань, изогнутая волной на постаменте" loading=lazy decoding="async"><div><p class="eyebrow">Зима / 2181</p><h2>Крыши научились гнуться</h2><p>Горожане покрыли первые двенадцать крыш упругой тканью. Во время зимней бури материал изгибался и направлял ветер вверх. После испытания панели стали ставить и над детскими площадками.</p><a class="button secondary" href="collection.html#fabric">Посмотреть «Ткань ветра»</a></div>
+      </article>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <p>Вымышленный цифровой музей будущего</p></div>
+      <nav aria-label="Навигация в подвале"><a href="collection.html">Коллекция</a><a href="tour.html">Экскурсия</a><a href="contact.html">Обратная связь</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Три экспоната из постоянной коллекции музея будущего СЛОЙ.">
+  <meta name="theme-color" content="#14111f">
+  <title>Коллекция · СЛОЙ</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Меню <span aria-hidden="true">≡</span></button>
+      <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="collection.html" aria-current="page">Коллекция</a><a href="archive.html">Хроника</a><a href="tour.html">Экскурсия</a><a href="contact.html">Контакты</a></nav>
+      <a class="header-ticket" href="tour.html">Начать экскурсию</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap intro">
+      <p class="eyebrow">Постоянная экспозиция</p>
+      <h1>Коллекция</h1>
+      <p>Что сделают люди, когда исчезнут привычные улицы, почва и городской покой? Три предмета из нашей коллекции предлагают свои ответы.</p>
+    </section>
+    <section class="wrap section content-start" aria-label="Экспонаты">
+      <div class="filter-row">
+        <div class="filters" role="group" aria-label="Тема экспонатов">
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="echo" aria-pressed="false">Память</button>
+          <button type="button" data-filter="seed" aria-pressed="false">Природа</button>
+          <button type="button" data-filter="fabric" aria-pressed="false">Город</button>
+        </div><p class="result-count" aria-live="polite">3 из 3</p>
+      </div>
+      <div class="card-grid">
+      <article class="card" data-category="echo" id="echo">
+        <div class="card-image"><img class="" src="assets/echo.webp" srcset="assets/echo-small.webp 600w, assets/echo.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Прозрачное ребристое голубое кольцо над тёмным постаментом" loading=lazy decoding="async"></div>
+        <div class="card-body">
+          <p class="card-meta"><span>Память</span><time>2174</time></p>
+          <h3>Кольцо эха</h3>
+          <p>Кольцо хранит последние звуки затопленного квартала. Чтобы услышать нужную улицу, посетитель поворачивает его на свет.</p>
+          <button class="button text-button" type="button" data-open="echo">Изучить экспонат</button>
+        </div>
+      </article>
+      <article class="card" data-category="seed" id="seed">
+        <div class="card-image"><img class="" src="assets/seed.webp" srcset="assets/seed-small.webp 600w, assets/seed.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Светящийся зелёный куб с молодыми побегами папоротника" loading=lazy decoding="async"></div>
+        <div class="card-body">
+          <p class="card-meta"><span>Природа</span><time>2162</time></p>
+          <h3>Семя 09</h3>
+          <p>В капсуле выжил папоротник из старой оранжереи. Его потомки озеленили кварталы, где годами ничего не росло.</p>
+          <button class="button text-button" type="button" data-open="seed">Изучить экспонат</button>
+        </div>
+      </article>
+      <article class="card" data-category="fabric" id="fabric">
+        <div class="card-image"><img class="" src="assets/fabric.webp" srcset="assets/fabric-small.webp 600w, assets/fabric.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Бордовая ребристая ткань, изогнутая волной на постаменте" loading=lazy decoding="async"></div>
+        <div class="card-body">
+          <p class="card-meta"><span>Город</span><time>2181</time></p>
+          <h3>Ткань ветра</h3>
+          <p>Гибкие панели на крышах меняли форму под напором воздуха и снимали нагрузку со старых зданий.</p>
+          <button class="button text-button" type="button" data-open="fabric">Изучить экспонат</button>
+        </div>
+      </article></div>
+      <div class="next-link"><a class="button secondary" href="archive.html">Читать хронику города</a></div>
+    </section>
+    <dialog class="object-dialog" aria-labelledby="dialog-title">
+      <button type="button" class="close-dialog" aria-label="Закрыть">×</button>
+      <div class="dialog-content"></div>
+    </dialog>
+    <template id="detail-echo">
+      <img class="" src="assets/echo.webp" srcset="assets/echo-small.webp 600w, assets/echo.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Прозрачное ребристое голубое кольцо над тёмным постаментом" loading=lazy decoding="async">
+      <div class="dialog-body">
+        <p class="eyebrow">Память / 2174</p>
+        <h2 id="dialog-title">Кольцо эха</h2>
+        <p>В музее кольцо включают на рассвете. На внешних слоях сохранился гул транспорта, на внутренних — шум окон, посуды и разговоров. Некоторые записи тише обычного дыхания.</p>
+        <p class="material"><strong>Материал</strong> Интерференционное стекло</p>
+      </div>
+    </template>
+    <template id="detail-seed">
+      <img class="" src="assets/seed.webp" srcset="assets/seed-small.webp 600w, assets/seed.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Светящийся зелёный куб с молодыми побегами папоротника" loading=lazy decoding="async">
+      <div class="dialog-body">
+        <p class="eyebrow">Природа / 2162</p>
+        <h2 id="dialog-title">Семя 09</h2>
+        <p>Для каждого растения капсула подбирала влажность и температуру. У экземпляра 09 система однажды отключилась, но побеги приспособились к холоду. Этот экземпляр оставили в музее как образец живучести.</p>
+        <p class="material"><strong>Материал</strong> Биогель и споры папоротника</p>
+      </div>
+    </template>
+    <template id="detail-fabric">
+      <img class="" src="assets/fabric.webp" srcset="assets/fabric-small.webp 600w, assets/fabric.webp 1200w" sizes="(max-width: 630px) 100vw, (max-width: 950px) 70vw, 900px" alt="Бордовая ребристая ткань, изогнутая волной на постаменте" loading=lazy decoding="async">
+      <div class="dialog-body">
+        <p class="eyebrow">Город / 2181</p>
+        <h2 id="dialog-title">Ткань ветра</h2>
+        <p>Ветер переставляет рёбра ткани, и панели отклоняют поток вверх. После первой зимы горожане заметили ещё одно свойство: на улицах стало тише во время бурь.</p>
+        <p class="material"><strong>Материал</strong> Упругие волокна и пьезонити</p>
+      </div>
+    </template>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <p>Вымышленный цифровой музей будущего</p></div>
+      <nav aria-label="Навигация в подвале"><a href="collection.html">Коллекция</a><a href="tour.html">Экскурсия</a><a href="contact.html">Обратная связь</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

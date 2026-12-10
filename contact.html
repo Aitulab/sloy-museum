@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Форма обратной связи и ответы на вопросы о цифровом музее СЛОЙ.">
+  <meta name="theme-color" content="#14111f">
+  <title>Контакты · СЛОЙ</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Меню <span aria-hidden="true">≡</span></button>
+      <nav id="main-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="collection.html">Коллекция</a><a href="archive.html">Хроника</a><a href="tour.html">Экскурсия</a><a href="contact.html" aria-current="page">Контакты</a></nav>
+      <a class="header-ticket" href="tour.html">Начать экскурсию</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap intro">
+      <p class="eyebrow">Связь с музеем</p>
+      <h1>Контакты</h1>
+      <p>Поделитесь впечатлениями об экскурсии или расскажите, какой предмет будущего вы бы добавили в коллекцию.</p>
+    </section>
+    <section class="wrap section content-start contact-grid" aria-label="Обратная связь">
+      <form class="contact-form" novalidate>
+        <h2>Оставить отзыв</h2>
+        <p class="form-note">Учебная форма. После проверки отзыв сохранится в этом браузере.</p>
+        <label for="name">Имя</label>
+        <input id="name" name="name" autocomplete="name" required minlength="2" maxlength="80" aria-describedby="name-error">
+        <span class="field-error" id="name-error"></span>
+        <label for="email">Электронная почта</label>
+        <input id="email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="email-error">
+        <span class="field-error" id="email-error"></span>
+        <label for="message">Сообщение</label>
+        <textarea id="message" name="message" rows="4" required minlength="10" maxlength="1000" aria-describedby="message-error"></textarea>
+        <span class="field-error" id="message-error"></span>
+        <button type="submit" class="button primary">Сохранить отзыв</button>
+        <p class="form-status" role="status"></p>
+      </form>
+      <div class="faq">
+        <h2>Частые вопросы</h2>
+        <details open><summary>Экспонаты существуют?</summary><p>Экспонаты, события и город вымышлены. Иллюстрации созданы специально для проекта.</p></details>
+        <details><summary>Сколько длится экскурсия?</summary><p>Около трёх минут. Прогресс сохраняется в текущем браузере, поэтому к экскурсии можно вернуться позже.</p></details>
+        <details><summary>Можно начать маршрут заново?</summary><p>Да. Кнопка перезапуска появится после завершения трёх залов.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div><a class="logo" href="index.html" aria-label="СЛОЙ, главная"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>слой<span class="logo-dot">.</span></span></a>
+      <p>Вымышленный цифровой музей будущего</p></div>
+      <nav aria-label="Навигация в подвале"><a href="collection.html">Коллекция</a><a href="tour.html">Экскурсия</a><a href="contact.html">Обратная связь</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
